@@ -6,11 +6,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.networkinterfaceimpl"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -36,6 +35,9 @@ android {
             )
         }
     }
+    buildFeatures {
+        buildConfig = true
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
         targetCompatibility = JavaVersion.VERSION_1_8
@@ -53,9 +55,9 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.6.0")
     implementation("com.google.android.material:material:1.8.0")
 
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("com.solanamobile:mobile-wallet-adapter-clientlib-ktx:2.0.1")
 

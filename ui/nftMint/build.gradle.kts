@@ -6,11 +6,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.nftmint"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -36,7 +35,7 @@ android {
     }
 
     composeOptions {
-        kotlinCompilerExtensionVersion = "1.4.1"
+        kotlinCompilerExtensionVersion = "1.5.15"
     }
 }
 
@@ -73,16 +72,16 @@ dependencies {
 
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
 
-    implementation("com.google.dagger:hilt-android-gradle-plugin:2.44.2")
-    implementation("androidx.room:room-ktx:2.5.0")
-    implementation("androidx.room:room-runtime:2.5.0")
-    kapt("androidx.room:room-compiler:2.5.0")
+    implementation("com.google.dagger:hilt-android-gradle-plugin:2.51.1")
+    implementation("androidx.room:room-ktx:2.6.1")
+    implementation("androidx.room:room-runtime:2.6.1")
+    kapt("androidx.room:room-compiler:2.6.1")
 
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:dagger:2.44.2")
-    kapt("com.google.dagger:dagger-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:dagger:2.51.1")
+    kapt("com.google.dagger:dagger-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("com.github.bumptech.glide:compose:1.0.0-alpha.1")
 

@@ -7,11 +7,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.walletconnectbutton"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -37,7 +36,7 @@ android {
     }
 
     composeOptions {
-        kotlinCompilerExtensionVersion = "1.4.1"
+        kotlinCompilerExtensionVersion = "1.5.15"
     }
 }
 
@@ -55,11 +54,11 @@ dependencies {
 
     implementation("androidx.hilt:hilt-navigation-compose:1.0.0")
 
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:dagger:2.44.2")
-    kapt("com.google.dagger:dagger-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:dagger:2.51.1")
+    kapt("com.google.dagger:dagger-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("com.solanamobile:mobile-wallet-adapter-clientlib-ktx:2.0.1")
     implementation("androidx.compose.material3:material3:1.1.0-alpha04")

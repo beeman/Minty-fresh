@@ -5,11 +5,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.settings"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -20,7 +19,7 @@ android {
     }
 
     composeOptions {
-        kotlinCompilerExtensionVersion = "1.4.1"
+        kotlinCompilerExtensionVersion = "1.5.15"
     }
 
     buildTypes {

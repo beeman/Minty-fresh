@@ -5,11 +5,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.gallery"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -20,7 +19,7 @@ android {
     }
 
     composeOptions {
-        kotlinCompilerExtensionVersion = "1.4.1"
+        kotlinCompilerExtensionVersion = "1.5.15"
     }
 
     buildTypes {
@@ -60,7 +59,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended:1.4.0-beta01")
     implementation("com.solanamobile:mobile-wallet-adapter-clientlib-ktx:2.0.1")
 
-    val cameraxVersion = "1.2.0"
+    val cameraxVersion = "1.5.0"
     implementation("androidx.camera:camera-core:${cameraxVersion}")
     implementation("androidx.camera:camera-camera2:${cameraxVersion}")
     implementation("androidx.camera:camera-lifecycle:${cameraxVersion}")

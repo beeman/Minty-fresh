@@ -7,11 +7,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.persistence"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -47,20 +46,20 @@ dependencies {
 
     implementation("androidx.datastore:datastore-preferences:1.0.0")
 
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:dagger:2.44.2")
-    kapt("com.google.dagger:dagger-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:dagger:2.51.1")
+    kapt("com.google.dagger:dagger-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("com.solanamobile:mobile-wallet-adapter-clientlib-ktx:2.0.1")
     implementation("com.github.metaplex-foundation:SolanaKT:2.0.0")
     implementation("androidx.compose.material3:material3:1.1.0-alpha04")
     implementation("androidx.navigation:navigation-compose:2.5.3")
 
-    implementation("androidx.room:room-ktx:2.5.0")
-    implementation("androidx.room:room-runtime:2.5.0")
-    kapt("androidx.room:room-compiler:2.5.0")
+    implementation("androidx.room:room-ktx:2.6.1")
+    implementation("androidx.room:room-runtime:2.6.1")
+    kapt("androidx.room:room-compiler:2.6.1")
 
     testImplementation("junit:junit:4.13.2")
 

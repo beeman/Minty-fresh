@@ -7,11 +7,10 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh.networkconfigs"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -38,12 +37,12 @@ dependencies {
     implementation(project(":libs:networkInterface"))
     implementation(project(":libs:networkInterfaceImpl"))
 
-    implementation("com.google.dagger:hilt-android-gradle-plugin:2.44.2")
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:dagger:2.44.2")
-    kapt("com.google.dagger:dagger-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    implementation("com.google.dagger:hilt-android-gradle-plugin:2.51.1")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:dagger:2.51.1")
+    kapt("com.google.dagger:dagger-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("androidx.core:core-ktx:1.9.0")
     implementation("androidx.appcompat:appcompat:1.6.0")

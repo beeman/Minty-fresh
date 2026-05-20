@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace = "com.solanamobile.mintyfresh"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.solanamobile.mintyfresh"
@@ -19,7 +19,10 @@ android {
         versionName = "v1.0.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        resourceConfigurations.addAll(listOf("en", "es", "pt", "pl", "it", "de", "fr", "nl", "ar", "zh", "hi", "ja", "ko", "ro", "ru"))
+    }
+
+    androidResources {
+        localeFilters.addAll(listOf("ar", "de", "en", "es", "fr", "hi", "it", "ja", "ko", "nl", "pl", "pt", "ro", "ru", "zh"))
     }
 
     signingConfigs {
@@ -37,7 +40,7 @@ android {
     }
 
     composeOptions {
-        kotlinCompilerExtensionVersion = "1.4.1"
+        kotlinCompilerExtensionVersion = "1.5.15"
     }
 
     buildTypes {
@@ -107,13 +110,13 @@ dependencies {
 
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
 
-    implementation("com.google.dagger:hilt-android-gradle-plugin:2.44.2")
+    implementation("com.google.dagger:hilt-android-gradle-plugin:2.51.1")
 
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:dagger:2.44.2")
-    kapt("com.google.dagger:dagger-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:dagger:2.51.1")
+    kapt("com.google.dagger:dagger-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("com.github.bumptech.glide:compose:1.0.0-alpha.1")
 
@@ -121,5 +124,5 @@ dependencies {
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
 
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.1.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
 }

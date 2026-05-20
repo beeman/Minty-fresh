@@ -16,11 +16,10 @@ if (project.rootProject.file("local.properties").exists()) {
 
 android {
     namespace = "com.solanamobile.mintyfresh.mintycore"
-    compileSdk = 33
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
-        targetSdk = 33
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
@@ -36,6 +35,10 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             buildConfigField("String", "BUNDLER_NODE_BASE_URL", "\"https://up.arweave.net/\"")
         }
+    }
+
+    buildFeatures {
+        buildConfig = true
     }
 
     lint {
@@ -60,12 +63,12 @@ dependencies {
 
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
 
-    implementation("com.google.dagger:hilt-android-gradle-plugin:2.44.2")
-    kapt("com.google.dagger:hilt-compiler:2.44.2")
-    implementation("com.google.dagger:dagger:2.44.2")
-    kapt("com.google.dagger:dagger-compiler:2.44.2")
-    implementation("com.google.dagger:hilt-android:2.44.2")
-    kapt("com.google.dagger:hilt-android:2.44.2")
+    implementation("com.google.dagger:hilt-android-gradle-plugin:2.51.1")
+    kapt("com.google.dagger:hilt-compiler:2.51.1")
+    implementation("com.google.dagger:dagger:2.51.1")
+    kapt("com.google.dagger:dagger-compiler:2.51.1")
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    kapt("com.google.dagger:hilt-android:2.51.1")
 
     implementation("com.solanamobile:mobile-wallet-adapter-clientlib-ktx:2.0.1")
 
@@ -77,7 +80,7 @@ dependencies {
 
     // Multibase Encoding + CID (IPFS file upload stuff)
     implementation("com.github.multiformats:java-multibase:1.1.1")
-    implementation("com.github.ipld:java-cid:1.3.5")
+    implementation("com.github.ipld:java-cid:v1.3.5")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("androidx.arch.core:core-testing:2.2.0")
